@@ -1,5 +1,3 @@
-# Documentação das Colunas do Dataset BIRDBASE
-
 O dataset **BIRDBASE** [1] é uma compilação global de traços aviários que abrange 78 características de todas as espécies de aves (11.589), gêneros, famílias e ordens, baseada nas taxonomias mais recentes. A documentação a seguir detalha as colunas solicitadas, com base na planilha "Legend" do arquivo original.
 
 ## 1. Informações Taxonômicas e Nomenclatura
