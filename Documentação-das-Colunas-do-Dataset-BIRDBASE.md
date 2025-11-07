@@ -29,7 +29,7 @@ As colunas a seguir detalham o status de conservação e a distribuição geogr�
 | Coluna | Descrição | Possíveis Valores |
 | :--- | :--- | :--- |
 | **2024 IUCN Red List category** | Categoria da Lista Vermelha da IUCN (2024). | **EX** (Extinct), **EW** (Extinct in the Wild), **CR** (Critically Endangered), **CR (PEW)** (Possibly Extinct in the Wild), **EN** (Endangered), **VU** (Vulnerable), **NT** (Near-threatened), **LC** (Least Concern), **DD** (Data Deficient). |
-| **RR** | Espécie de **alcance restrito** (tamanho do alcance global < 50.000 km²). | **1** (Alcance Restrito), **0** (Não Restrito). |
+| **[RR](https://github.com/fabiosoares/birdbase/wiki/Coluna-RR)** | Espécie de **alcance restrito** (tamanho do alcance global < 50.000 km²). | **1** (Alcance Restrito), **0** (Não Restrito). |
 | **ISL** | Indica se a reprodução da espécie é restrita a ilhas. | **1** (Restrito a ilhas), **0** (Não restrito a ilhas). |
 | **RLM** | **Reino Biogeográfico** da espécie. | **A** (Australiano), **C** (Cosmopolita), **E** (Hemisfério Oriental), **F** (Afrotropical), **I** (Indomalaio), **L** (Neotropical), **M** (Madagascar & ilhas), **N** (Neártico), **O** (Oceania), **P** (Paleártico), **S** (Polo Sul), **W** (Wallacea), **Z** (Nova Zelândia & ilhas). |
 | **LAT** | **Faixa Latitudinal** da espécie, baseada nos trópicos e círculos polares. | **1** (Tropical), **2** (Tropical-Temperado), **3** (Temperado), **4** (Temperado-Polar), **5** (Polar). |
