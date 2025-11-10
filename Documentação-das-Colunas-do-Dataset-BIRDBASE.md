@@ -61,7 +61,7 @@ As colunas de habitat são binárias (1 = presente, 0 = ausente) ou representam 
 
 | Coluna | Descrição | Possíveis Valores |
 | :--- | :--- | :--- |
-| **F** | **Floresta** (inclui floresta secundária, pântano, taiga, etc.). | 1 (Sim) / 0 (Não) |
+| **[F](https://github.com/fabiosoares/birdbase/wiki/Coluna-F)** | **Floresta** (inclui floresta secundária, pântano, taiga, etc.). | 1 (Sim) / 0 (Não) |
 | **BM** | **Bambu**. | 1 (Sim) / 0 (Não) |
 | **WD** | **Bosque** (inclui savana arborizada, floresta decídua/seca, etc.). | 1 (Sim) / 0 (Não) |
 | **SH** | **Arbustos** (inclui matagal, cerrado, caatinga, etc.). | 1 (Sim) / 0 (Não) |
