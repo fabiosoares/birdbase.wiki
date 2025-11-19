@@ -87,7 +87,7 @@ As colunas de dieta ponderada (Wt) representam a importância relativa de cada t
 | Coluna | Descrição | Possíveis Valores |
 | :--- | :--- | :--- |
 | **Primary Diet** | O principal tipo de dieta. Atribuído se uma categoria ponderada for $\ge 6$. Caso contrário, é classificado como Carnívoro, Herbívoro ou Onívoro. | Nomes de dietas (ex: Invertebrate, Frugivore, Carnivore, Omnivore). |
-| **IN-Wt** | Peso da dieta de **Invertebrados** (artrópodes, insetos, moluscos, etc.). | 0 a 10 |
+| **[IN-Wt](https://github.com/fabiosoares/birdbase/wiki/Coluna-In%E2%80%90Wt)** | Peso da dieta de **Invertebrados** (artrópodes, insetos, moluscos, etc.). | 0 a 10 |
 | **FR-Wt** | Peso da dieta de **Frutas** (inclui drupas). | 0 a 10 |
 | **NE-Wt** | Peso da dieta de **Néctar**. | 0 a 10 |
 | **SE-Wt** | Peso da dieta de **Sementes** (inclui milho, nozes, grãos). | 0 a 10 |
