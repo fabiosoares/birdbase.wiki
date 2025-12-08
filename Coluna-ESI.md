@@ -54,3 +54,13 @@ ORDER BY esi DESC;
 <hr>
 <p>Se quiser, posso te mostrar <strong>como o ESI se correlaciona com o campo <code inline="">rr</code> (alcance restrito)</strong> — geralmente espécies de <strong>alcance restrito têm ESI alto</strong>.<br>
 Quer que eu monte uma análise interpretativa sobre essa relação?</p></body></html>
+
+
+estou usando o banco de aves birdbase.Existe um campo chamado ESI (Ecological Specialization Index) é um dos mais interessantes da BirdBase (e também aparece em bases derivadas como AVONET ou EltonTraits). Ele mede o quanto uma espécie é especialista ou generalista ecologicamente.
+
+Valores únicos encontrados na base:
+[ 796,  921,  523, 1000, 1398, 1523, 2000, 1046,  602, 1222, 1301, 1699,  824,
+ 1097,  745,  620,  699,  678,  553, 1155,  854, <NA>,  456,  201,  495,  444,
+  569,  319,  398,  377,  481]
+
+Onde posso cortar para classificar a ave como Generalista, Intermediário e Especialista?
