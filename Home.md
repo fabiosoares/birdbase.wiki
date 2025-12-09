@@ -4,11 +4,16 @@ Birdbase é resultado do trabalho de 26 anos do biólogo, ecologista e ornitólo
 
 ## Links
 
+### Bases
+
 [Repositório Springer Nature](https://springernature.figshare.com/articles/dataset/BIRDBASE_A_Global_Database_of_Avian_Biogeography_Conservation_Ecology_and_Life_History_Traits/27051040?file=55634729])
+
+- [Documentação das Colunas](https://github.com/fabiosoares/birdbase/wiki/Documenta%C3%A7%C3%A3o-das-Colunas-do-Dataset-BIRDBASE)
+
+[Lista de Aves do Brasil - Crawler](https://pt.wikipedia.org/wiki/Lista_de_aves_do_Brasil)
 
 ### Imagens
 [Birds Of The World](https://birdsoftheworld.org/bow/species)
 
-## Documentação
 
-[Documentação das Colunas](https://github.com/fabiosoares/birdbase/wiki/Documenta%C3%A7%C3%A3o-das-Colunas-do-Dataset-BIRDBASE)
+
