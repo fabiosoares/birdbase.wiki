@@ -100,7 +100,7 @@ As colunas de dieta ponderada (Wt) representam a importância relativa de cada t
 | **Desc** | Descrição de itens alimentares diversos. | Texto livre. |
 | **DB** | **Amplitude de Dieta** (Diet Breadth), o número de tipos de alimentos principais consumidos. | Valores numéricos inteiros. |
 | **Diet_Lit** | Indica se a informação de dieta é publicada em uma fonte (1) ou interpolada (0). | **1** (Publicada), **0** (Interpolada). |
-| **ESI** | **Índice de Especialização Ecológica** ($\log_{10} (100 / [\text{amplitude dietética} \times \text{amplitude de habitat}])$). | Valores numéricos (máximo de 2 para espécies mais especializadas). |
+| **[ESI](https://github.com/fabiosoares/birdbase/wiki/Coluna-ESI)** | **Índice de Especialização Ecológica** ($\log_{10} (100 / [\text{amplitude dietética} \times \text{amplitude de habitat}])$). | Valores numéricos (máximo de 2 para espécies mais especializadas). |
 
 ## 5. Comportamento Social e Reprodutivo
 
