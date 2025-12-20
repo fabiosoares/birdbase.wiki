@@ -5,7 +5,7 @@ FROM dim_especies
 </code></pre><p>❌ Incorreto:</p><pre><code class="language-sql">select id_especie from dim_especies
 </code></pre><hr><h3>1.2 Identificadores (tabelas e colunas)</h3><ul><li><p>Sempre em <strong>snake_case</strong></p></li><li><p>Sempre em <strong>minúsculas</strong></p></li><li><p>Evitar abreviações ambíguas</p></li></ul><p>✅ Correto:</p><pre><code class="language-sql">id_especie
 dt_observacao
-qt_individuos
+qtd_individuos
 </code></pre><p>❌ Incorreto:</p><pre><code class="language-sql">IdEspecie
 dataObs
 qtd
@@ -19,8 +19,7 @@ QUALIFY
 ORDER BY
 </code></pre><hr><h3>2.2 Quebra de linhas</h3><ul><li><p><strong>Uma coluna por linha</strong></p></li><li><p><strong>Uma cláusula por bloco</strong></p></li><li><p>Vírgula <strong>no final da linha</strong>, não no início</p></li></ul><pre><code class="language-sql">SELECT
     id_especie,
-    nm_especie,
-    categoria_iucn
+    nm_especie
 FROM dim_especies
 </code></pre><hr><h2>3. CTEs (Common Table Expressions)</h2><h3>3.1 Uso obrigatório de CTEs</h3><ul><li><p>Proibido SQL monolítico complexo</p></li><li><p>Cada CTE deve ter <strong>responsabilidade única</strong></p></li><li><p>Nome da CTE deve descrever o que ela representa</p></li></ul><pre><code class="language-sql">WITH especies_validas AS (
     SELECT
