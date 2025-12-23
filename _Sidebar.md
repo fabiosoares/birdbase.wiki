@@ -16,17 +16,12 @@
   - [Coluna RR](https://github.com/fabiosoares/birdbase/wiki/Coluna-RR)
 
 ### 🛡️ Governança
-- [Visão Geral](Governanca)
-  - [Qualidade de Dados](Governanca-Qualidade)
-  - [Segurança](Governanca-Seguranca)
-
+- [Visão Geral](https://github.com/fabiosoares/birdbase/wiki/Governan%C3%A7a)
 
 ### 📐 Padrões e Boas Práticas
 - Visão Geral
   - [Guia de Estilo SQL](https://github.com/fabiosoares/birdbase/wiki/Guia-de-Estilo-SQL)
   - [Padrões de Nomenclatura](https://github.com/fabiosoares/birdbase/wiki/Padr%C3%B5es-de-Nomenclatura)
-  - [Boas Práticas dbt](Boas-Praticas-dbt)
-  - [Documentação e Comentários](Boas-Praticas-Documentacao)
 
 
 
