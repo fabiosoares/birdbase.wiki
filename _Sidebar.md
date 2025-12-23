@@ -1,4 +1,4 @@
-# 📚 Wiki do Projeto BirdBase
+# 📚 [Wiki do Projeto BirdBase](https://github.com/fabiosoares/birdbase/wiki)
 
 ## 🧭 Navegação
 
