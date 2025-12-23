@@ -1,5 +1,3 @@
-Perfeito, Fabio — vamos entender isso com um olhar **ornitológico e ecológico**.
-
 O campo **`rr` (Espécie de alcance restrito)** indica o **tamanho da área geográfica total onde uma espécie ocorre naturalmente**, ou seja, o seu **alcance global**.
 
 👉 **Significado prático:**
@@ -27,7 +25,3 @@ Espécies com **alcance restrito (`rr = 1`)**:
 
 * **Formicivora grantsaui** (choquinha-de-alagoas): ocorre apenas na Mata Atlântica de Alagoas e Pernambuco → `rr = 1`
 * **Turdus rufiventris** (sabiá-laranjeira): amplamente distribuído no Brasil e países vizinhos → `rr = 0`
-
----
-
-Se quiser, posso te mostrar **como cruzar o campo `rr` com regiões biogeográficas** (por exemplo, para identificar hotspots de aves restritas no Neotrópico) — quer que eu te mostre um exemplo SQL disso?
