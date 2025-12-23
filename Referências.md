@@ -11,3 +11,6 @@
 # Tutoriais
 [Youtube - Como criar Dashboards com IMAGENS no Looker Studio (Passo a Passo)](https://www.youtube.com/watch?v=3qVyjLfo7zQ)
 Acessado em 28/11/2025
+
+# Outros
+[Style Guide](https://public.tableau.com/app/profile/karinna.riddett/viz/SampleStyleGuide_16823485802430/SampleStyleGuide)
