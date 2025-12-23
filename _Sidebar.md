@@ -20,5 +20,15 @@
   - [Qualidade de Dados](Governanca-Qualidade)
   - [Segurança](Governanca-Seguranca)
 
+
+### 📐 Padrões e Boas Práticas
+- Visão Geral
+  - [Guia de Estilo SQL](https://github.com/fabiosoares/birdbase/wiki/Guia-de-Estilo-SQL)
+  - [Padrões de Nomenclatura](Padroes-Nomenclatura)
+  - [Boas Práticas dbt](Boas-Praticas-dbt)
+  - [Documentação e Comentários](Boas-Praticas-Documentacao)
+
+
+
 ### 📚 [Referências](https://github.com/fabiosoares/birdbase/wiki/Refer%C3%AAncias)
 
