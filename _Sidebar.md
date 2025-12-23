@@ -24,7 +24,7 @@
 ### 📐 Padrões e Boas Práticas
 - Visão Geral
   - [Guia de Estilo SQL](https://github.com/fabiosoares/birdbase/wiki/Guia-de-Estilo-SQL)
-  - [Padrões de Nomenclatura](Padroes-Nomenclatura)
+  - [Padrões de Nomenclatura](https://github.com/fabiosoares/birdbase/wiki/Padr%C3%B5es-de-Nomenclatura)
   - [Boas Práticas dbt](Boas-Praticas-dbt)
   - [Documentação e Comentários](Boas-Praticas-Documentacao)
 
