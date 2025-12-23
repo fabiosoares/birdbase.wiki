@@ -32,7 +32,7 @@ O objetivo é garantir **clareza semântica, consistência técnica e escalabili
 ```text
 id_especie
 dt_observacao
-qt_individuos
+qtd_individuos
 ```
 
 ❌ Incorreto:
@@ -52,14 +52,13 @@ qtdIndiv
 | Prefixo | Significado        | Exemplo                  |
 | ------- | ------------------ | ------------------------ |
 | `id_`   | Identificador      | `id_especie`             |
-| `cd_`   | Código             | `cd_iucn`                |
+| `sgk_`  | Surrogate Key      | `sgk_habitat`            |
+| `cod_`  | Código             | `cd_iucn`                |
 | `nm_`   | Nome               | `nm_especie`             |
 | `ds_`   | Descrição          | `ds_habitat`             |
 | `dt_`   | Data               | `dt_observacao`          |
-| `hr_`   | Hora               | `hr_observacao`          |
-| `qt_`   | Quantidade         | `qt_individuos`          |
+| `qtd_`  | Quantidade         | `qt_individuos`          |
 | `vl_`   | Valor numérico     | `vl_area_km2`            |
-| `pc_`   | Percentual         | `pc_cobertura_florestal` |
 | `is_`   | Booleano           | `is_ameacada`            |
 | `tp_`   | Tipo/Classificação | `tp_habitat`             |
 | `sg_`   | Sigla              | `sg_pais`                |
@@ -286,11 +285,3 @@ Antes de criar ou alterar um campo, valide:
 * Analytics Engineering Best Practices
 * dbt Documentation Guidelines
 * ISO 11179 (Metadata)
-
----
-
-Se desejar, posso:
-
-* Ajustar o padrão para **outro idioma**
-* Criar um **validador automático (SQLFluff/dbt tests)**
-* Adaptar exemplos especificamente ao **BirdBase**
