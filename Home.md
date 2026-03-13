@@ -30,6 +30,9 @@ Birdbase é resultado do trabalho de 26 anos do biólogo, ecologista e ornitólo
 
 - **Ambiental e Pesquisa**
 
+O modelo, ao prever que uma espécie de ave frugívora (comedora de frutas) de uma determinada floresta está em alto risco, não está apenas dizendo "salvem o passarinho". Ele está emitindo um alerta estratégico: "A capacidade de regeneração desta floresta está comprometida. Ações de proteção do habitat são urgentes para evitar um colapso ecológico local."
+É essa conexão direta entre o status da ave e a saúde funcional do ambiente que torna o trabalho tão relevante para a conservação em geral.
+
 ---
 
 ## 🔍 3. Dor/Oportunidade de Melhoria
