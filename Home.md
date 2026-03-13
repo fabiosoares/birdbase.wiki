@@ -64,7 +64,7 @@ O modelo, ao prever que uma espécie de ave frugívora (comedora de frutas) de u
 7. **Validação e iteração:** Testar com especialistas e ajustar conforme feedback.
 8. **Deploy:** Disponibilizar dashboards e modelo para stakeholders.
 
-**Recursos necessários:** BigQuery, dbt, ferramentas de BI (ex: Looker, Power BI, Tableau), ambiente de machine learning (Python, Jupyter, etc).
+**Recursos necessários:** BigQuery, dbt, ferramentas de BI (Looker), ambiente de machine learning (Python e Colab).
 
 **Desafios previstos:** 
 - Qualidade e completude dos dados
