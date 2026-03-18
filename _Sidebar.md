@@ -6,7 +6,7 @@
 
 #### Sprint 1
 - [Definição do Problema e Definição do Caso de Uso](https://github.com/fabiosoares/birdbase/wiki) Well
-- [Seleção e Avaliação das Bases de Dados] Fabio
+- [Seleção e Avaliação das Bases de Dados](https://github.com/fabiosoares/birdbase/wiki/Sele%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-das-Bases-de-Dados)
 - [Desenho da Arquitetura](Arquitetura-ETL) Descrição Thonny
 - [Escolhas das Ferramentas e Tecnologias a Serem Utilizadas]
 - [Trello](https://trello.com/b/dNbypfWm/birdbase)
