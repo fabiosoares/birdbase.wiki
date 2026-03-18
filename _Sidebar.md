@@ -2,6 +2,9 @@
 
 ## 🧭 Navegação
 
+### 💼 Negócio
+- [Processo Atual de Classificação de Espécies](https://github.com/fabiosoares/birdbase/wiki/Processo-Atual-de-Classifica%C3%A7%C3%A3o-de-Esp%C3%A9cies)
+
 ### 🏗️ Arquitetura
 - [Visão Geral](Arquitetura)
   - [Modelo de Dados](Arquitetura-Modelo-Dados)
