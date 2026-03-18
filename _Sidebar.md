@@ -4,6 +4,29 @@
 
 ### 🎓 Entregáveis Mackenzie
 
+#### Sprint 1
+- [Definição do Problema e Definição do Caso de Uso](https://github.com/fabiosoares/birdbase/wiki) Well
+- [Seleção e Avaliação das Bases de Dados] Fabio
+- [Desenho da Arquitetura](Arquitetura-ETL) Descrição Thonny
+- [Escolhas das Ferramentas e Tecnologias a Serem Utilizadas]
+- [Trello](https://trello.com/b/dNbypfWm/birdbase)
+
+### Sprint 2
+- [Modelagem das camadas de dados - Thonny]
+- Proposição de pipelines de CI/CD e infraestrutura como código Well
+- Análise exploratória - Fabio
+- [Dashboard](https://lookerstudio.google.com/reporting/8d6f3439-8997-43c4-9a0e-164db09650fd/page/p_vuzehhyvxd)
+
+### Sprint 3
+- Levantamento de Requisitos Principais - Well
+
+### Sprint 4
+- [Desenvolvimento das camadas de dados](https://storage.googleapis.com/birdbase_documentation/index.html#!/model/model.birdbase.fat_aves_detalhadas)
+- [Dashboard de Resultados](https://lookerstudio.google.com/reporting/8d6f3439-8997-43c4-9a0e-164db09650fd/page/p_o6ndcc30zd)
+
+## Sprint 5
+- [Apresentação](https://docs.google.com/presentation/d/1qDjlmYkUQfNd2VMCcKca-FCCYz2NIcEo/edit?slide=id.p1#slide=id.p1)
+
 
 
 ### 💼 Negócio
