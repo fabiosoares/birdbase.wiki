@@ -14,7 +14,7 @@
 ### Sprint 2
 - [Modelagem das camadas de dados - Thonny]
 - Proposição de pipelines de CI/CD e infraestrutura como código Well
-- Análise exploratória - Fabio
+- [Análise exploratória](https://github.com/fabiosoares/birdbase/wiki/An%C3%A1lise-explorat%C3%B3ria)
 - [Dashboard](https://lookerstudio.google.com/reporting/8d6f3439-8997-43c4-9a0e-164db09650fd/page/p_vuzehhyvxd)
 
 ### Sprint 3
