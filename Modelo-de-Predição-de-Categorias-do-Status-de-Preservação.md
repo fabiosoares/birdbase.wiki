@@ -147,3 +147,37 @@ Em modelos de conservação ou saúde, a Acurácia pode ser enganosa. O que real
 **O Trade-off (Troca):** Para conseguir capturar mais espécies em risco, a Precisão caiu. Agora, quando o modelo diz que uma ave está "Ameaçada", ele acerta em 41% das vezes. Na prática, isso gera alguns "falsos alarmes", mas para a biologia de conservação, é melhor investigar uma espécie segura do que ignorar uma que está sumindo.
 
 O LightGBM com pesos balanceados provou ser a melhor arquitetura  para este problema de classes desbalanceadas. Ele parou de simplesmente "chutar" que tudo é Pouco Preocupante e passou a arriscar classificações nas categorias críticas.
+
+## 🚀 XGBoost
+
+### Relatório de Classificação
+
+Acurácia Global: 0.7451 (74,5%)
+
+O XGBoost demonstrou uma capacidade superior em capturar padrões de risco, sendo o modelo mais "protetor" (com maior detecção de ameaças) testado até o momento.
+
+Classe | Precisão | Recall (Sensibilidade) | F1-Score | Suporte (n)
+-- | -- | -- | -- | --
+AMEAÇADO | 0,42 | 0,58 | 0,49 | 262
+EXTINTO | 0,88 | 0,88 | 0,88 | 33
+EXTINTO NA NATUREZA | 0,00 | 0,00 | 0,00 | 1
+POUCO PREOCUPANTE | 0,93 | 0,81 | 0,87 | 1749
+QUASE AMEAÇADO | 0,20 | 0,33 | 0,25 | 187
+  |   |   |   |  
+Acurácia Geral |   |   | 0,75 | 2232
+Média Ponderada | 0,81 | 0,75 | 0,77 | 2232
+
+### 🔍 Diagnóstico do Modelo
+
+Por que o XGBoost se destacou?
+
+**Recorde de Recall em "AMEAÇADO":** O valor de 0.58 é o mais alto até agora. Isso significa que o XGBoost consegue identificar corretamente quase 6 em cada 10 espécies ameaçadas. Comparado ao primeiro modelo (que identificava apenas 1 em 10), este é um avanço gigantesco para a utilidade prática do projeto.
+
+**Consistência em "EXTINTO":** Mantém um F1-Score altíssimo de 0.88, provando que as características de extinção no seu dataset são muito robustas e bem capturadas por algoritmos de gradient boosting.
+
+**Precisão em "POUCO PREOCUPANTE":** Com 0.93 de precisão, quando o modelo diz que uma ave está segura, a chance de ele estar certo é altíssima. Isso reduz o risco de deixar uma ave ameaçada passar por "segura" (falsos negativos perigosos).
+
+**O Desafio "QUASE AMEAÇADO":** Esta continua sendo a classe mais difícil (F1 de 0.25). Biologicamente, isso faz sentido, pois espécies "quase ameaçadas" compartilham muitas características com as "pouco preocupantes", tornando a fronteira de decisão muito sutil para o algoritmo.
+
+# 🔨 Veredito Técnico
+Entre o LightGBM (Recall 0.51) e o XGBoost (Recall 0.58), o XGBoost é o vencedor para este problema específico de conservação. Ele sacrifica um pouco da classe majoritária para garantir que mais espécies em perigo sejam sinalizadas.
