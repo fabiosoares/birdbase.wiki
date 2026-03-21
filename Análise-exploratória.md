@@ -1,6 +1,7 @@
-# EDA
+# 🔍 EDA
 
-## Valores Faltantes
+## ❌ Valores Faltantes
+
 
 ![Valores Faltantes](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-valores-faltantes.png)
 
@@ -8,7 +9,7 @@
 
 - Colunas como mig, alt, irreg, disp, dentreoutras,  são as mais problemáticas, com grandes percentuais de lacuna.
 
-## Estatística
+## 🔢 Estatística
 
 ![Estatística](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-estatistica.png)
 
@@ -67,8 +68,72 @@ disp | 587.0 | 1.0 | 0.0 | 1.0 | 1.0 | 1.0 | 1.0 | 1.0
 sed | 9174.0 | 1.0 | 0.0 | 1.0 | 1.0 | 1.0 | 1.0 | 1.0
 
 ### Destaques da Análise
-Variáveis com valor constante: As colunas alt, irreg, disp e sed possuem desvio padrão 0, o que significa que todos os valores presentes nessas colunas são idênticos (neste caso, o valor 1).
+**Variáveis com valor constante:** As colunas alt, irreg, disp e sed possuem desvio padrão 0, o que significa que todos os valores presentes nessas colunas são idênticos (neste caso, o valor 1).
 
-### Outliers gritantes: Na coluna clutch_max (tamanho máximo da ninhada), o valor máximo é 4095, o que é biologicamente improvável para aves e sugere um erro de entrada de dados ou uma unidade de medida diferente.
+**Outliers gritantes:** Na coluna clutch_max (tamanho máximo da ninhada), o valor máximo é 4095, o que é biologicamente improvável para aves e sugere um erro de entrada de dados ou uma unidade de medida diferente.
 
-### Massa Corporal: A média de average_mass é puxada para cima por valores extremos (máximo de 11.450.000), indicando uma distribuição fortemente assimétrica à direita. Outras possibilidades são erro de entrada de dados ou uma unidade de medida diferente.
+**Massa Corporal:** A média de average_mass é puxada para cima por valores extremos (máximo de 11.450.000), indicando uma distribuição fortemente assimétrica à direita. Outras possibilidades são erro de entrada de dados ou uma unidade de medida diferente.
+
+## 🏷 Categóricos
+
+Coluna | count | unique | top | freq
+-- | -- | -- | -- | --
+english_name_birdlife_ioc_clements_avilist | 11589 | 11588 | Rufous-headed Chachalaca | 2
+latin_birdlife_ioc_clements_avilist | 11589 | 11589 | Tangara cyanomelas | 1
+hbw_birdlife_international_v9_1 | 11195 | 11195 | Tangara cyanomelas | 1
+ioc_world_bird_list_v15_1 | 11250 | 11250 | Tangara velia | 1
+ebird_clements_v2024b | 11145 | 11145 | Tangara velia | 1
+avilist_v1_2025 | 11131 | 11131 | Tangara velia | 1
+order | 11589 | 40 | Passeriformes | 6964
+family_ioc_15_1 | 11250 | 256 | Tyrannidae | 446
+family_clements_v2024b | 11145 | 254 | Tyrannidae | 440
+family_hbw_birdlife_v9_1_2024 | 11195 | 247 | Tyrannidae | 450
+family_avilist_v1_2025 | 11131 | 252 | Tyrannidae | 441
+genus | 11589 | 2399 | Zosterops | 115
+species | 11589 | 6386 | affinis | 33
+source | 11589 | 60 | BOTW | 6692
+2024_iucn_red_list_category | 11195 | 10 | LC | 8741
+rlm | 11589 | 89 | L | 3942
+xmin | 1614 | 167 | 0 | 382
+normmin | 11185 | 260 | 0 | 7081
+elevational_range | 11116 | 5941 | 0-1000 | 1025
+normmax | 11136 | 510 | 1000 | 931
+xmax | 2907 | 287 | 2000 | 168
+o_desc | 43 | 4 | Lava fields | 2
+primary_habitat | 11589 | 14 | Forest | 6680
+primary_diet | 11589 | 14 | Invertebrate | 6221
+in_wt | 11589 | 66 | 10 | 3491
+fr_wt | 11589 | 47 | 0 | 6853
+ne_wt | 11589 | 18 | 0 | 9902
+se_wt | 11589 | 35 | 0 | 7941
+ve_wt | 11589 | 24 | 0 | 9512
+fi_wt | 11589 | 19 | 0 | 10689
+sc_wt | 11589 | 12 | 0 | 11003
+pl_wt | 11589 | 26 | 0 | 9635
+ms_wt | 11589 | 11 | 0 | 11107
+desc | 354 | 85 | Eggs | 191
+social_1 | 6650 | 30 | 5 | 659
+social_2 | 6650 | 30 | 4 | 478
+social_3 | 6650 | 30 | 3 | 860
+social_4 | 6650 | 30 | 3 | 544
+social_5 | 6650 | 30 | 5 | 399
+social_6 | 6648 | 30 | 6 | 504
+nest_type | 8074 | 17 | OCP | 2958
+nest_sbs | 8260 | 37 | OT | 2555
+incu_sex | 4132 | 7 | F | 2453
+para_2 | 2175 | 4 | 1 | 1230
+brs2 | 3701 | 43 | 80 | 17
+prod2 | 225 | 10 | 9 | 319
+flightlessness | 11589 | 3 | No | 11481
+
+### Destaques da Análise
+
+**Dominância Taxonômica:** A ordem Passeriformes representa a grande maioria do dataset (6.964 registros), e a família Tyrannidae é a mais frequente em todas as classificações listadas.
+
+**Conservação:** A maioria das espécies (8.741) está classificada como LC (Least Concern) na lista vermelha da IUCN.
+
+**Ecologia:** O habitat primário predominante é a Floresta (Forest) e a dieta principal é composta por Invertebrados.
+
+**Capacidade de Voo:** Como esperado para uma base de aves, a imensa maioria (11.481) possui capacidade de voo ("No" para flightlessness).
+
+## 📶 Exploração de Valores Únicos
