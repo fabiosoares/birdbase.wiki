@@ -162,6 +162,47 @@ https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-matr
 
 Acabamos não nos aprofundando na análise.
 
-# EDA focado em Categorias de Conservação
+# 🔍 EDA focado em Categorias de Conservação
+
+## 🐦 Exploração da distribuição das categorias da coluna `tp_categoria_conservacao` para entender a proporção
+
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-contagem-especies-por-conservacao.png
+
+
+Categoria de Conservação | Contagem (n) | Percentual (%)
+-- | -- | --
+POUCO PREOCUPANTE | 8.741 | 75,42%
+AMEAÇADO | 1.311 | 11,31%
+QUASE AMEAÇADO | 935 | 8,07%
+NÃO ESPECIFICADO | 432 | 3,73%
+EXTINTO | 165 | 1,42%
+EXTINTO NA NATUREZA | 5 | 0,04%
+Total | 11.589 | 100,00%
+
+### Destaques da Análise
+
+**Dominância:** Mais de 3/4 das espécies (75,42%) estão na categoria "Pouco Preocupante", o que é um sinal positivo para a biodiversidade geral da base.
+
+**Zona de Risco:** Se somarmos as categorias "Ameaçado" e "Quase Ameaçado", temos 19,38% das espécies (mais de 2.200 táxons) que exigem atenção ou esforços de conservação.
+
+**Perdas Definitivas:** O dataset registra 170 espécies que já não existem mais no estado selvagem (Extinto + Extinto na Natureza).
+
+**Lacuna de Dados:** Existem 432 espécies (3,73%) sem classificação especificada, o que pode representar uma oportunidade para enriquecimento da base de dados através da predição.
+
+## 🐦 Distribuição das Categorias de Conservação
+*Visualização* da distribuição das categorias em um gráfico de barras, usando o `conservation_counts` calculado anteriormente
+
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicao-categoria-estatus-conservacao.png
+
+Como previsto, o df/realidade é bem desbalanceado
+
+## 🐦 Análise de Características Numéricas por Categoria de Conservação
+
+Seleção de colunas numéricas chave e comparação de suas distribuições para as diferentes categorias de conservação, com foco em como essas características se apresentam nas espécies 'EXTINTO' em comparação com as outras categorias.
+
+Estatísticas descritivas (média, mediana, desvio padrão) das colunas numéricas, agrupadas por `tp_categoria_conservacao`. Isso ajudará a entender a tendência central e a dispersão dessas características nas diferentes categorias de conservação.
+
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-estatistias-descritivas.png
+
 
 
