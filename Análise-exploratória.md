@@ -202,7 +202,7 @@ Seleção de colunas numéricas chave e comparação de suas distribuições par
 
 Estatísticas descritivas (média, mediana, desvio padrão) das colunas numéricas, agrupadas por `tp_categoria_conservacao`. Isso ajudará a entender a tendência central e a dispersão dessas características nas diferentes categorias de conservação.
 
-### 📊 Análise Multivariada por Categoria de Conservação
+### Análise Multivariada por Categoria de Conservação
 
 #### **1. Quantidade de Habitats Principais**
 Esta métrica indica a versatilidade ambiental das espécies.
@@ -247,3 +247,66 @@ Indica a amplitude da dieta (Generalista vs. Especialista).
 **Generalistas sobrevivem melhor:** O grupo **Pouco Preocupante** tem a maior média de habitats (**3.09**) e o menor índice de especialização (**1324.06**), confirmando que a flexibilidade ecológica é uma vantagem evolutiva contra a extinção.
 **Dieta:** Curiosamente, a amplitude da dieta não varia tão drasticamente entre os grupos vivos (médias próximas de 2.0), embora as espécies extintas também apresentem a dieta mais restrita (**1.61**).
 
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-boxsplot.png
+
+## 🐦 Análise de Características Categóricas por Categoria de Conservação
+
+Analise das distribuições percentuais de características categóricas chave para cada categoria de conservação, identificando padrões de habitats, dietas e comportamentos.
+
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicao-percentual-habitat-conservacao.png
+
+### Habitat e Dieta vs. Conservação
+
+#### 1. Distribuição de Habitats Principais (%)
+
+A Floresta é o habitat dominante em todas as categorias, mas observe as variações críticas:
+
+Categoria | Floresta | Área Úmida | Marinho | Arbustivo | Savana
+-- | -- | -- | -- | -- | --
+POUCO PREOCUPANTE | 55,68% | 5,18% | 1,30% | 11,13% | 2,52%
+AMEAÇADO | 61,10% | 7,48% | 7,40% | 5,72% | 0,99%
+QUASE AMEAÇADO | 67,59% | 5,56% | 2,67% | 6,84% | 0,53%
+EXTINTO | 64,85% | 12,12% | 1,82% | 6,06% | 0,00%
+EXTINTO NA NATUREZA | 80,00% | 0,00% | 0,00% | 0,00% | 0,00%
+
+**Insight:** Espécies Extintas apresentam uma dependência altíssima de Áreas Úmidas (12,12%), o dobro da média das espécies pouco preocupantes. Já o habitat Marinho concentra um percentual alarmante de espécies Ameaçadas (7,40%).
+
+#### 2. Perfil Dietético (%)
+
+A base da alimentação revela vulnerabilidades específicas:
+
+Categoria | Invertebrados | Frutas | Sementes | Peixes | Onívoro
+-- | -- | -- | -- | -- | --
+POUCO PREOCUPANTE | 54,47% | 11,11% | 8,02% | 1,99% | 9,70%
+AMEAÇADO | 47,52% | 12,59% | 6,41% | 5,11% | 10,37%
+QUASE AMEAÇADO | 54,12% | 14,76% | 4,17% | 2,99% | 7,81%
+EXTINTO | 34,55% | 12,73% | 9,70% | 4,85% | 3,03%
+
+**Insight:** Dietas baseadas em Peixes e Frutas aparecem com maior frequência em categorias de risco (Ameaçado/Quase Ameaçado) do que em espécies estáveis.
+
+#### 3. Padrão de Migração (%)
+
+Comportamento: Migração e Sedentarismo
+
+Categoria | Migrante | Migrante Parcial | Não Informado
+-- | -- | -- | --
+POUCO PREOCUPANTE | 14,35% | 7,38% | 78,27%
+AMEAÇADO | 14,49% | 2,67% | 82,84%
+EXTINTO | 1,21% | 0,61% | 98,18%
+
+**Nota:** A falta de informação sobre migração em espécies extintas (98%) é um reflexo óbvio da dificuldade de estudar comportamentos sazonais de animais que já desapareceram.
+
+#### 4. Sedentarismo (%)
+
+Categoria | Sedentário (SIM) | Não Informado
+-- | -- | --
+POUCO PREOCUPANTE | 80,49% | 19,51%
+AMEAÇADO | 74,07% | 25,93%
+EXTINTO | 42,42% | 57,58%
+
+### Destaques da Análise
+**Vulnerabilidade Florestal:** O fato de mais de 60% das espécies ameaçadas e extintas serem dependentes de florestas reforça que o desmatamento é o principal vetor de risco para este dataset.
+
+**O Fator Especialista:** Espécies extintas mostram uma dieta menos diversificada (baixa taxa de onívoros - 3,03%) e alta dependência de habitats específicos como Áreas Úmidas.
+
+**Qualidade dos Dados:** Existe um "vazio de conhecimento" em espécies extintas e ameaçadas (altas taxas de "Não Informado"), o que pode dificultar modelos preditivos de conservação que dependam de variáveis comportamentais.
