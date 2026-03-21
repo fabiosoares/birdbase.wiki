@@ -51,6 +51,8 @@ O "Ponto Cego" das Ameaçadas: O Recall de 0.14 para a categoria Ameaçado é pr
 
 **Extinto na Natureza:** Com apenas 1 exemplo no suporte, o modelo não teve dados suficientes para aprender os padrões desta classe (Resultado 0.00).
 
+
+
 ### 🏆 Top 10 Features: Importância do Modelo
 
 Ranking | Variável (Feature) | Importância | Categoria
@@ -74,3 +76,74 @@ Ranking | Variável (Feature) | Importância | Categoria
 **Investimento Reprodutivo:** Variáveis como o número máximo de ovos e o tempo de incubação/fledging (tempo para o filhote sair do ninho) mostram que a estratégia de vida da ave influencia seu risco. Aves que levam muito tempo para criar poucos filhotes demoram mais para recuperar suas populações após desastres.
 
 **O Peso da Ignorância:** A presença de tp_alcance_restrito_NÃO INFORMADO como a 7ª feature mais importante é curiosa. Isso sugere que a ausência de informação sobre o alcance de uma ave é, por si só, um forte indicativo de que ela pode estar em uma categoria de risco (possivelmente porque espécies raras são mais difíceis de estudar).
+
+## 🌲 Random Forest Balanceado
+
+class_weight='balanced'. Isso faz com que o modelo ajuste automaticamente os pesos das classes inversamente proporcionais à sua frequência, dando mais importância às classes minoritárias durante o treinamento e potencialmente melhorando seu desempenho nessas classes.
+
+### Relatório de Classificação
+
+Classe | Precisão | Recall | F1-Score | Suporte (n)
+-- | -- | -- | -- | --
+AMEAÇADO | 0,67 | 0,11 | 0,20 | 262
+EXTINTO | 1,00 | 0,73 | 0,84 | 33
+EXTINTO NA NATUREZA | 0,00 | 0,00 | 0,00 | 1
+POUCO PREOCUPANTE | 0,81 | 1,00 | 0,89 | 1749
+QUASE AMEAÇADO | 1,00 | 0,01 | 0,02 | 187
+  |   |   |   |  
+Acurácia Geral |   |   | 0,81 | 2232
+Média Ponderada | 0,81 | 0,81 | 0,74 | 2232
+
+
+### 🔍 Diagnóstico do Modelo
+
+Ao comparar este resultado com o anterior, notamos um fenômeno clássico de ajuste de conservadorismo do modelo:
+
+**Aumento Crítico na Precisão:**
+
+Para a classe QUASE AMEAÇADO, a precisão saltou de 0.75 para 1.00. Isso significa que agora, quando o modelo diz que uma ave está nesta categoria, ele está 100% certo.
+
+O mesmo ocorreu com a classe EXTINTO (subiu para 1.00).
+
+**Queda no Recall (Sensibilidade):**
+
+Embora a precisão tenha subido, o Recall caiu (de 0.14 para 0.11 em "Ameaçado" e de 0.02 para 0.01 em "Quase Ameaçado").
+
+Tradução: O modelo tornou-se extremamente "exigente". Ele só classifica uma ave como ameaçada se tiver certeza absoluta, deixando passar ainda mais casos reais (falsos negativos).
+
+**Dominância da Classe Majoritária:**
+
+O modelo continua rotulando quase tudo como POUCO PREOCUPANTE (Recall 1.00). Para fins práticos de conservação, isso é perigoso, pois o modelo falha em sinalizar a maioria das espécies que realmente precisam de atenção.
+
+## 💡 LightGBM
+
+### Relatório de Classificação
+A nova versão com o LightGBM trouxe uma mudança drástica e, do ponto de vista de conservação ambiental, muito mais útil. Embora a acurácia global tenha caído de 0.81 para 0.74, o modelo agora é muito mais sensível às espécies em risco.
+
+O LightGBM conseguiu quebrar a "inércia" da classe majoritária, apresentando um equilíbrio melhor entre precisão e sensibilidade (recall).
+
+Classe | Precisão | Recall (Sensibilidade) | F1-Score | Suporte (n)
+-- | -- | -- | -- | --
+AMEAÇADO | 0,41 | 0,51 | 0,45 | 262
+EXTINTO | 0,88 | 0,88 | 0,88 | 33
+EXTINTO NA NATUREZA | 0,00 | 0,00 | 0,00 | 1
+POUCO PREOCUPANTE | 0,92 | 0,82 | 0,87 | 1749
+QUASE AMEAÇADO | 0,20 | 0,35 | 0,26 | 187
+  |   |   |   |  
+Acurácia Geral |   |   | 0,74 | 2232
+Média Ponderada | 0,80 | 0,74 | 0,77 | 2232
+
+### 🔍 Diagnóstico do Modelo
+
+Por que este modelo é "melhor" apesar da acurácia menor?
+Em modelos de conservação ou saúde, a Acurácia pode ser enganosa. O que realmente importa aqui é o salto no Recall:
+
+**Detecção de Ameaçados:** O Recall para AMEAÇADO subiu de 0.11 para 0.51. Isso significa que o modelo agora identifica corretamente metade das espécies em perigo (antes ele ignorava quase 90%).
+
+**Identificação de Quase Ameaçados:** O Recall subiu de 0.01 para 0.35. O modelo começou a aprender os padrões sutis que diferenciam uma ave segura de uma que está começando a entrar em risco.
+
+**Excelente performance em Extintos:** Com 0.88 de F1-Score, o modelo está quase impecável em separar as espécies extintas das demais, o que valida as características biológicas (especialização e habitat) como fortes preditores.
+
+**O Trade-off (Troca):** Para conseguir capturar mais espécies em risco, a Precisão caiu. Agora, quando o modelo diz que uma ave está "Ameaçada", ele acerta em 41% das vezes. Na prática, isso gera alguns "falsos alarmes", mas para a biologia de conservação, é melhor investigar uma espécie segura do que ignorar uma que está sumindo.
+
+O LightGBM com pesos balanceados provou ser a melhor arquitetura  para este problema de classes desbalanceadas. Ele parou de simplesmente "chutar" que tudo é Pouco Preocupante e passou a arriscar classificações nas categorias críticas.
