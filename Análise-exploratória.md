@@ -310,3 +310,25 @@ EXTINTO | 42,42% | 57,58%
 **O Fator Especialista:** Espécies extintas mostram uma dieta menos diversificada (baixa taxa de onívoros - 3,03%) e alta dependência de habitats específicos como Áreas Úmidas.
 
 **Qualidade dos Dados:** Existe um "vazio de conhecimento" em espécies extintas e ameaçadas (altas taxas de "Não Informado"), o que pode dificultar modelos preditivos de conservação que dependam de variáveis comportamentais.
+
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-.distribuicao-habitat-categoria-conservacao.png
+
+# 🐦 Potenciais Fatores de Extinção
+
+Sintese dos principais fatores ou características que parecem estar associados a espécies com o status de conservação 'EXTINTO', buscando padrões e diferenças significativas.
+
+A análise das características numéricas e categóricas das espécies classificadas como 'EXTINTO' e 'EXTINTO NA NATUREZA' revela padrões importantes quando comparadas a outras categorias de conservação, especialmente 'POUCO PREOCUPANTE'.
+
+**Características Numéricas:**
+*   **Número de Habitats Principais (`qtd_habitats_principais`)**: Espécies extintas (média de ~1.5) demonstraram uma dependência significativamente menor de habitats principais em comparação com espécies pouco preocupantes (média de ~3.1). Isso sugere uma menor adaptabilidade a diferentes ambientes.
+*   **Índice de Especialização Ecológica (`nr_esi_indice_especializacao_ecologica`)**: Espécies 'EXTINTO' apresentaram um ESI médio notavelmente mais alto (~1642) do que as espécies 'POUCO PREOCUPANTE' (~1324). Um ESI mais elevado indica uma maior especialização ecológica, tornando essas espécies mais vulneráveis a perturbações em seus nichos específicos.
+*   **Quantidade de Tipos de Alimentos Consumidos (`qtd_tp_alimentos_principais_consumidos`)**: Houve uma ligeira tendência de espécies extintas consumirem menos tipos de alimentos principais (média de ~1.6) em comparação com as pouco preocupantes (média de ~1.99), indicando uma possível especialização alimentar, embora menos acentuada que os outros fatores numéricos.
+
+**Características Categóricas:**
+*   **Habitat Principal (`tp_habitat_principal`)**: Espécies extintas exibiram uma alta concentração em 'Floresta' e 'Área Úmida', com proporções menores em 'Bosque' e 'Arbustivo' em comparação com espécies pouco preocupantes. Isso reforça a ideia de uma dependência de poucos tipos de habitat.
+*   **Dieta (`tp_dieta_portugues`)**: Embora 'Invertebrados' seja uma dieta comum, espécies extintas tiveram uma porcentagem menor nessa categoria e porcentagens comparáveis ou ligeiramente maiores em 'Frutas' e 'Sementes'. Um fator relevante foi a alta proporção de 'Sem Informação' para dietas de espécies extintas, o que pode indicar dados escassos devido à sua raridade pré-extinção ou uma especialização não documentada.
+*   **Padrões de Movimento (`ds_migracao` e `tp_sedentario`)**: Ambas as colunas apresentaram uma porcentagem muito alta de 'NÃO INFORMADO' para espécies extintas. Isso dificulta conclusões firmes, mas a baixa ocorrência de comportamento migratório ('MIGRANTE') e a menor proporção de espécies conhecidas como sedentárias ('SIM') em comparação com as pouco preocupantes, juntamente com a falta de dados, podem sugerir populações mais isoladas e menos capacidade de escapar de ameaças localizadas, ou simplesmente uma lacuna de dados.
+
+**Sumário de Potenciais Fatores de Extinção:**
+
+As espécies que atingiram o status de 'EXTINTO' ou 'EXTINTO NA NATUREZA' parecem ter sido particularmente suscetíveis devido a uma combinação de **restrição de habitat e alta especialização ecológica**. A dependência de um número limitado de tipos de habitat, como florestas e áreas úmidas, as tornava extremamente vulneráveis a mudanças ambientais e perda de habitat. A elevada especialização ecológica, refletida no alto índice ESI, indica uma dependência de nichos ecológicos muito específicos, o que amplifica a sensibilidade a qualquer alteração nesses nichos. Além disso, uma possível especialização alimentar, embora menos proeminente, pode ter contribuído para a vulnerabilidade. A escassez de informações sobre seus padrões de migração e sedentarismo sugere que esses comportamentos podem ter sido menos estudados ou que a falta de dados por si só é um indicador da raridade e isolamento dessas espécies antes de sua extinção. Em suma, a incapacidade de se adaptar a uma gama diversificada de ambientes e recursos, combinada com uma alta dependência de condições ecológicas específicas, emergem como fatores cruciais para a extinção dessas aves.
