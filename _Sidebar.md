@@ -23,6 +23,7 @@
 ### Sprint 4
 - [Desenvolvimento das camadas de dados](https://storage.googleapis.com/birdbase_documentation/index.html#!/model/model.birdbase.fat_aves_detalhadas)
 - [Dashboard de Resultados](https://lookerstudio.google.com/reporting/8d6f3439-8997-43c4-9a0e-164db09650fd/page/p_o6ndcc30zd)
+- [Modelo de Classificação](https://github.com/fabiosoares/birdbase/wiki/Modelo-de-Classifica%C3%A7%C3%A3o-de-Categorias-do-Status-de-Preserva%C3%A7%C3%A3o)
 
 ## Sprint 5
 - [Apresentação](https://docs.google.com/presentation/d/1qDjlmYkUQfNd2VMCcKca-FCCYz2NIcEo/edit?slide=id.p1#slide=id.p1)
