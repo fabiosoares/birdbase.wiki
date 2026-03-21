@@ -150,3 +150,18 @@ Erros em para_2: Na coluna para_2, aparecem valores como '30-dez.' e '31-dez.'. 
 
 **Padronização Numérica:** As colunas de peso (ne_wt, fi_wt, etc.) misturam strings ('T'), inteiros e decimais com vírgula.
 
+## 📊 Histogramas
+
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicoes.png
+
+Há desbalanceamento nos dados.
+
+## 🟥 Matriz de Correlação
+
+https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-matriz-de-correlacao.png
+
+Acabamos não nos aprofundando na análise.
+
+# EDA focado em Categorias de Conservação
+
+
