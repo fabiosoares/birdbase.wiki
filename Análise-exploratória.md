@@ -202,7 +202,48 @@ Seleção de colunas numéricas chave e comparação de suas distribuições par
 
 Estatísticas descritivas (média, mediana, desvio padrão) das colunas numéricas, agrupadas por `tp_categoria_conservacao`. Isso ajudará a entender a tendência central e a dispersão dessas características nas diferentes categorias de conservação.
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-estatistias-descritivas.png
+### 📊 Análise Multivariada por Categoria de Conservação
 
+#### **1. Quantidade de Habitats Principais**
+Esta métrica indica a versatilidade ambiental das espécies.
+| Categoria | count | mean | std | min | 50% (Mediana) | max |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **POUCO PREOCUPANTE** | 8741.0 | **3.09** | 1.54 | 1.0 | 3.0 | 11.0 |
+| **AMEAÇADO** | 1311.0 | **2.29** | 1.28 | 1.0 | 2.0 | 7.0 |
+| **QUASE AMEAÇADO** | 935.0 | **2.31** | 1.26 | 1.0 | 2.0 | 8.0 |
+| **NÃO ESPECIFICADO** | 432.0 | **2.66** | 1.74 | 1.0 | 2.0 | 10.0 |
+| **EXTINTO** | 165.0 | **1.53** | 0.91 | 1.0 | 1.0 | 5.0 |
+| **EXTINTO NA NATUREZA** | 5.0 | **2.60** | 1.14 | 1.0 | 3.0 | 4.0 |
 
+---
+
+#### **2. Índice de Especialização Ecológica (ESI)**
+Valores mais altos geralmente indicam maior especialização (maior dependência de recursos específicos).
+| Categoria | count | mean | std | min | 50% (Mediana) | max |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **EXTINTO** | 139.0 | **1641.83** | 322.44 | 602.0 | 1699.0 | 2000.0 |
+| **QUASE AMEAÇADO** | 935.0 | **1488.48** | 342.25 | 456.0 | 1523.0 | 2000.0 |
+| **AMEAÇADO** | 1311.0 | **1453.20** | 339.94 | 456.0 | 1398.0 | 2000.0 |
+| **NÃO ESPECIFICADO** | 431.0 | **1411.14** | 385.49 | 444.0 | 1398.0 | 2000.0 |
+| **POUCO PREOCUPANTE** | 8741.0 | **1324.06** | 344.88 | 201.0 | 1301.0 | 2000.0 |
+| **EXTINTO NA NATUREZA** | 5.0 | **1273.00** | 437.70 | 824.0 | 1222.0 | 2000.0 |
+
+---
+
+#### **3. Quantidade de Tipos de Alimentos Consumidos**
+Indica a amplitude da dieta (Generalista vs. Especialista).
+| Categoria | count | mean | std | min | 50% (Mediana) | max |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **EXTINTO NA NATUREZA** | 5.0 | **2.60** | 1.52 | 1.0 | 2.0 | 5.0 |
+| **NÃO ESPECIFICADO** | 432.0 | **2.04** | 1.12 | 0.0 | 2.0 | 7.0 |
+| **AMEAÇADO** | 1311.0 | **2.01** | 1.00 | 1.0 | 2.0 | 6.0 |
+| **POUCO PREOCUPANTE** | 8741.0 | **1.99** | 1.00 | 1.0 | 2.0 | 7.0 |
+| **QUASE AMEAÇADO** | 935.0 | **1.84** | 0.94 | 1.0 | 2.0 | 6.0 |
+| **EXTINTO** | 165.0 | **1.61** | 1.13 | 0.0 | 2.0 | 5.0 |
+
+### Destaques da Análise
+
+**A Regra da Especialização:** Existe uma correlação visível entre especialização e risco de extinção. Espécies **Extintas** possuem a menor média de habitats (**1.53**) e o maior índice de especialização ecológica (**1641.83**). Isso sugere que aves que dependem de poucos ambientes são muito mais vulneráveis.
+**Generalistas sobrevivem melhor:** O grupo **Pouco Preocupante** tem a maior média de habitats (**3.09**) e o menor índice de especialização (**1324.06**), confirmando que a flexibilidade ecológica é uma vantagem evolutiva contra a extinção.
+**Dieta:** Curiosamente, a amplitude da dieta não varia tão drasticamente entre os grupos vivos (médias próximas de 2.0), embora as espécies extintas também apresentem a dieta mais restrita (**1.61**).
 
