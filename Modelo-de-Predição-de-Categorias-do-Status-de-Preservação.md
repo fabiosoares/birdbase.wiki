@@ -39,6 +39,8 @@ QUASE AMEAÇADO | 0,75 | 0,02 | 0,03 | 187
 Média Ponderada | 0,79 | 0,81 | 0,74 | 2232
 Acurácia Geral |   |   | 0,81 | 2232
 
+![Random Forest](https://github.com/fabiosoares/birdbase/blob/main/docs/img/modelos/rf-matrix-confusao.png)
+
 ### 🔍 Diagnóstico do Modelo
 
 Embora a acurácia de 0.81 pareça alta, o modelo sofre do clássico problema de desequilíbrio de classes, mesmo com o uso de pesos balanceados:
@@ -94,6 +96,7 @@ QUASE AMEAÇADO | 1,00 | 0,01 | 0,02 | 187
 Acurácia Geral |   |   | 0,81 | 2232
 Média Ponderada | 0,81 | 0,81 | 0,74 | 2232
 
+![Randon Forest Balanceado](https://github.com/fabiosoares/birdbase/blob/main/docs/img/modelos/rf-balenceado-matrix-confusao.png)
 
 ### 🔍 Diagnóstico do Modelo
 
@@ -133,6 +136,8 @@ QUASE AMEAÇADO | 0,20 | 0,35 | 0,26 | 187
 Acurácia Geral |   |   | 0,74 | 2232
 Média Ponderada | 0,80 | 0,74 | 0,77 | 2232
 
+![LightGBM](https://github.com/fabiosoares/birdbase/blob/main/docs/img/modelos/lgbm-matriz-confusao.png)
+
 ### 🔍 Diagnóstico do Modelo
 
 Por que este modelo é "melhor" apesar da acurácia menor?
@@ -166,6 +171,8 @@ QUASE AMEAÇADO | 0,20 | 0,33 | 0,25 | 187
   |   |   |   |  
 Acurácia Geral |   |   | 0,75 | 2232
 Média Ponderada | 0,81 | 0,75 | 0,77 | 2232
+
+![XGBoost](https://github.com/fabiosoares/birdbase/blob/main/docs/img/modelos/xgb-matriz-confusao.png)
 
 ### 🔍 Diagnóstico do Modelo
 
