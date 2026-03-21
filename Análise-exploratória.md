@@ -137,3 +137,16 @@ flightlessness | 11589 | 3 | No | 11481
 **Capacidade de Voo:** Como esperado para uma base de aves, a imensa maioria (11.481) possui capacidade de voo ("No" para flightlessness).
 
 ## 📶 Exploração de Valores Únicos
+
+![Exploração de Valores Únicos](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-exploracao-valores-unicos.png)
+
+Criamos uma função para compreensão de campos numéricos e despadronização de valores, o que foi feito mais tarde no dbt.
+
+### Destaques da Análise
+
+**Inconsistência de Case:** Na coluna incu_sex, você tem 'F' e 'f'. Isso deve ser padronizado para um único valor.
+
+Erros em para_2: Na coluna para_2, aparecem valores como '30-dez.' e '31-dez.'. O esperado seria 0 ou 1. O campo para_2 significa 	vítima de Parasitismo de Ninho (o ninho da espécie é parasitado).
+
+**Padronização Numérica:** As colunas de peso (ne_wt, fi_wt, etc.) misturam strings ('T'), inteiros e decimais com vírgula.
+
