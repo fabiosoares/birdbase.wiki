@@ -36,7 +36,7 @@ A esteira foi projetada para ingestão e transformação de dados do Birdbase co
 
 1. **Cloud Scheduler** dispara o pipeline na data/hora configurada (cron). A imagem abaixo ilustra o agendamento do Scheduler:
 
-  https://github.com/fabiosoares/birdbase/blob/main/docs/img/Infra/Schedule-cron.png
+  ![](https://github.com/fabiosoares/birdbase/blob/main/docs/img/Infra/Schedule-cron.png)
 
 2. **Cloud Workflows** orquestra a execução:
   - Ingestão paralela dos endpoints `/birds/birdbase`, `/birds/names` e `/birds/images` (imagens com verificação incremental no GCS).
@@ -46,7 +46,7 @@ A esteira foi projetada para ingestão e transformação de dados do Birdbase co
 
 3. **Cloud Run / BigQuery**: a API e o job executam, dados são carregados no BigQuery; logs centralizados no Cloud Logging.
 
-  https://github.com/fabiosoares/birdbase/blob/main/docs/img/Infra/log.png
+  ![](https://github.com/fabiosoares/birdbase/blob/main/docs/img/Infra/log.png)
 
 ---
 
