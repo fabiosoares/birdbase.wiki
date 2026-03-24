@@ -42,7 +42,7 @@ A esteira foi projetada para ingestão e transformação de dados do Birdbase co
   - Ingestão paralela dos endpoints `/birds/birdbase`, `/birds/names` e `/birds/images` (imagens com verificação incremental no GCS).
   - Após ingestão, execução do Cloud Run Job (`birdbase-dbt`) para transformação via dbt.
 
-  !(https://github.com/fabiosoares/birdbase/blob/main/docs/img/Infra/execute-workflow.png)
+  ![](https://github.com/fabiosoares/birdbase/blob/main/docs/img/Infra/execute-workflow.png)
 
 3. **Cloud Run / BigQuery**: a API e o job executam, dados são carregados no BigQuery; logs centralizados no Cloud Logging.
 
