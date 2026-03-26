@@ -12,7 +12,7 @@
 - [Trello](https://trello.com/b/dNbypfWm/birdbase)
 
 ### Sprint 2
-- [Modelagem das camadas de dados - Thonny]
+- [Modelagem das camadas de dados](https://github.com/fabiosoares/birdbase/wiki/Modelagem-das-Camadas-de-Dados)
 - [Proposição de pipelines de CI/CD e infraestrutura como código](https://github.com/fabiosoares/birdbase/wiki/Proposi%C3%A7%C3%A3o-de-pipelines-de-CI-CD-e-infraestrutura-como-c%C3%B3digo) Lucas
 - [Análise exploratória](https://github.com/fabiosoares/birdbase/wiki/An%C3%A1lise-explorat%C3%B3ria)
 - [Dashboard](https://lookerstudio.google.com/reporting/8d6f3439-8997-43c4-9a0e-164db09650fd/page/p_vuzehhyvxd)
