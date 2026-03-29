@@ -17,9 +17,11 @@ Variável alvo identificada: tp_categoria_conservacao
 Número de features numéricas: 11
 
 Features numéricas: ['nr_ninhada_minima_anual', 'nr_ninhada_maxima_anual', 'nr_ovos_minimo_por_ninhada', 'nr_ovos_maximo_por_ninhada', 'nr_dias_incubacao_minima', 'nr_dias_incubacao_maxima', 'nr_dias_periodo_fledging_minimo', 'nr_dias_periodo_fledging_maximo', 'qtd_habitats_principais', 'nr_esi_indice_especializacao_ecologica', 'qtd_tp_alimentos_principais_consumidos']
-Número de features categóricas: 37
 
-Features categóricas: ['sgk_ordem', 'tp_ordem_latin', 'ds_ordem', 'tp_familia', 'tp_genero', 'tp_especie', 'nm_cientifico', 'nm_portugues', 'nm_popular', 'nm_cientifico_portugues', 'nm_gcp_path_image', 'tp_ds_ordem', 'tp_comportamento_colonial', 'is_comportamento_forma_bando', 'is_comportamento_pares_grupos_familiares', 'tp_comportamento_solitario_pares', 'tp_comportamento_solitario', 'tp_comportamento_monogamia', 'tp_comportamento_poligamia', 'tp_comportamento_criacao_cooperativa', 'tp_sexo_incubacao', 'tp_parasita_ninho', 'tp_parasita_ninho_vitima', 'nm_reino_biogeografico', 'tp_alcance_restrito', 'tp_reproducao_restrita_ilhas', 'tp_faixa_latitudinal', 'ds_habitat_principal', 'tp_habitat_principal', 'ds_dieta', 'tp_dieta_portugues', 'ds_voo', 'ds_migracao', 'tp_migracao_altitudinal_elevacional', 'tp_movimento_irregular', 'tp_dispersao_longa_distancia', 'tp_sedentario']
+
+Número de features categóricas: 26
+
+Features categóricas: ['tp_ordem_latin', 'tp_ds_ordem', 'tp_comportamento_colonial', 'is_comportamento_forma_bando', 'is_comportamento_pares_grupos_familiares', 'tp_comportamento_solitario_pares', 'tp_comportamento_solitario', 'tp_comportamento_monogamia', 'tp_comportamento_poligamia', 'tp_comportamento_criacao_cooperativa', 'tp_sexo_incubacao', 'tp_parasita_ninho', 'tp_parasita_ninho_vitima', 'nm_reino_biogeografico', 'tp_alcance_restrito', 'tp_reproducao_restrita_ilhas', 'tp_faixa_latitudinal', 'ds_habitat_principal', 'tp_habitat_principal', 'tp_dieta_portugues', 'ds_voo', 'ds_migracao', 'tp_migracao_altitudinal_elevacional', 'tp_movimento_irregular', 'tp_dispersao_longa_distancia', 'tp_sedentario']
 
 ## 📐 Pré Processamento
 
