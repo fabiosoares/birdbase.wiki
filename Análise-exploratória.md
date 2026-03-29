@@ -152,13 +152,13 @@ Erros em para_2: Na coluna para_2, aparecem valores como '30-dez.' e '31-dez.'. 
 
 ## 📊 Histogramas
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicoes.png
+![alt](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicoes.png)
 
 Há desbalanceamento nos dados.
 
 ## 🟥 Matriz de Correlação
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-matriz-de-correlacao.png
+![alt](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-matriz-de-correlacao.png)
 
 Acabamos não nos aprofundando na análise.
 
@@ -166,7 +166,7 @@ Acabamos não nos aprofundando na análise.
 
 ## 🐦 Exploração da distribuição das categorias da coluna `tp_categoria_conservacao` para entender a proporção
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-contagem-especies-por-conservacao.png
+![alt](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-contagem-especies-por-conservacao.png)
 
 
 Categoria de Conservação | Contagem (n) | Percentual (%)
@@ -192,7 +192,7 @@ Total | 11.589 | 100,00%
 ## 🐦 Distribuição das Categorias de Conservação
 *Visualização* da distribuição das categorias em um gráfico de barras, usando o `conservation_counts` calculado anteriormente
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicao-categoria-estatus-conservacao.png
+![alt](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicao-categoria-estatus-conservacao.png)
 
 Como previsto, o df/realidade é bem desbalanceado
 
@@ -247,13 +247,13 @@ Indica a amplitude da dieta (Generalista vs. Especialista).
 **Generalistas sobrevivem melhor:** O grupo **Pouco Preocupante** tem a maior média de habitats (**3.09**) e o menor índice de especialização (**1324.06**), confirmando que a flexibilidade ecológica é uma vantagem evolutiva contra a extinção.
 **Dieta:** Curiosamente, a amplitude da dieta não varia tão drasticamente entre os grupos vivos (médias próximas de 2.0), embora as espécies extintas também apresentem a dieta mais restrita (**1.61**).
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-boxsplot.png
+![alt](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-boxsplot.png)
 
 ## 🐦 Análise de Características Categóricas por Categoria de Conservação
 
 Analise das distribuições percentuais de características categóricas chave para cada categoria de conservação, identificando padrões de habitats, dietas e comportamentos.
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicao-percentual-habitat-conservacao.png
+![alt](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-distribuicao-percentual-habitat-conservacao.png)
 
 ### Habitat e Dieta vs. Conservação
 
@@ -311,7 +311,7 @@ EXTINTO | 42,42% | 57,58%
 
 **Qualidade dos Dados:** Existe um "vazio de conhecimento" em espécies extintas e ameaçadas (altas taxas de "Não Informado"), o que pode dificultar modelos preditivos de conservação que dependam de variáveis comportamentais.
 
-https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-.distribuicao-habitat-categoria-conservacao.png
+![alt](https://github.com/fabiosoares/birdbase/blob/main/docs/img/exploratoria/eda-.distribuicao-habitat-categoria-conservacao.png)
 
 # 🐦 Potenciais Fatores de Extinção
 
