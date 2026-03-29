@@ -145,3 +145,28 @@ Considerando a importância de identificar corretamente as aves em status de con
 
 Os modelos LightGBM e XGBoost, apesar de serem algoritmos poderosos, não demonstraram a mesma eficácia para este problema específico, especialmente nas classes de maior interesse para a conservação. Portanto, a recomendação é utilizar o **Random Forest Balanceado** para a predição do status de conservação de aves.
 
+#  Aqui estão as 20 features mais relevantes:
+
+Feature | Importance
+-- | --
+tp_alcance_restrito_NÃO INFORMADO | 0.071375
+nr_esi_indice_especializacao_ecologica | 0.055337
+tp_alcance_restrito_NÃO | 0.053136
+qtd_habitats_principais | 0.041845
+tp_alcance_restrito_SIM | 0.040300
+nr_ovos_maximo_por_ninhada | 0.036633
+nr_dias_incubacao_minima | 0.035145
+qtd_tp_alimentos_principais_consumidos | 0.031327
+tp_sexo_incubacao_FEMEA | 0.029745
+nr_dias_periodo_fledging_minimo | 0.029414
+tp_reproducao_restrita_ilhas_NÃO | 0.021596
+nr_ovos_minimo_por_ninhada | 0.020205
+tp_reproducao_restrita_ilhas_SIM | 0.019013
+tp_sexo_incubacao_NÃO INFORMADO | 0.016701
+nm_reino_biogeografico_L - Neotropical | 0.016134
+nm_reino_biogeografico_O - Oceania | 0.015799
+nm_reino_biogeografico_I - Indomalaio | 0.013888
+nr_dias_incubacao_maxima | 0.013858
+tp_dieta_portugues_Frutas | 0.013122
+tp_dieta_portugues_Invertebrados | 0.013122
+
